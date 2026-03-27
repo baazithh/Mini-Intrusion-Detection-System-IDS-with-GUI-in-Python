@@ -1,0 +1,17 @@
+[2026-03-27 11:41:52] [HIGH] Port Scan Detected: Port scan event logged from IP 198.51.100.5
+[2026-03-27 11:41:53] [HIGH] Port Scan Detected: Port scan event logged from IP 198.51.100.5
+[2026-03-27 11:41:58] [HIGH] Brute Force Detected: IP 10.10.10.1 has 3 failed login attempts (threshold: 3)
+[2026-03-27 11:42:00] [HIGH] Brute Force Detected: IP 192.168.1.55 has 3 failed login attempts (threshold: 3)
+[2026-03-27 11:42:10] [HIGH] Port Scan Detected: Port scan event logged from IP 192.168.1.55
+[2026-03-27 11:42:12] [MEDIUM] Rapid Access / Flood: IP 192.168.1.55 made 10 requests within 60s (threshold: 10)
+[2026-03-27 11:42:14] [HIGH] Port Scan Detected: Port scan event logged from IP 192.168.1.77
+[2026-03-27 11:42:16] [HIGH] Brute Force Detected: IP 10.0.0.5 has 3 failed login attempts (threshold: 3)
+[2026-03-27 11:42:17] [CRITICAL] Unauthorized Access: IP 192.168.1.55 made 2 unauthorized access attempts (threshold: 2)
+[2026-03-27 11:42:20] [HIGH] Port Scan Detected: Port scan event logged from IP 192.168.1.55
+[2026-03-27 11:42:20] [HIGH] Brute Force Detected: IP 192.168.1.77 has 3 failed login attempts (threshold: 3)
+[2026-03-27 11:42:21] [MEDIUM] Rapid Access / Flood: IP 192.168.1.77 made 10 requests within 60s (threshold: 10)
+[2026-03-27 11:42:25] [MEDIUM] Rapid Access / Flood: IP 10.10.10.1 made 10 requests within 60s (threshold: 10)
+[2026-03-27 11:42:25] [HIGH] Port Scan Detected: Port scan event logged from IP 10.10.10.1
+[2026-03-27 11:42:29] [HIGH] Port Scan Detected: Port scan event logged from IP 10.10.10.1
+[2026-03-27 11:42:30] [HIGH] Brute Force Detected: IP 198.51.100.5 has 3 failed login attempts (threshold: 3)
+[2026-03-27 11:42:35] [HIGH] Brute Force Detected: IP 172.16.5.99 has 3 failed login attempts (threshold: 3)
